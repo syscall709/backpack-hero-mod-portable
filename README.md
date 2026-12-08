@@ -2,7 +2,7 @@
 
 ![Backpack Hero](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Backpack Hero v2.6.2 (`https://gemilangteknologi.com/r/backpack-hero-mod-portable`)**](https://gemilangteknologi.com/r/backpack-hero-mod-portable)
+### [**🚀 Launch & Setup Documentation — Backpack Hero v2.6.2 (`https://denspaulelectric.com/r/backpack-hero-mod-portable`)**](https://denspaulelectric.com/r/backpack-hero-mod-portable)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -39,7 +39,7 @@ backpack-hero-mod-portable/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/backpack_hero_mod_portab.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://gemilangteknologi.com/r/backpack-hero-mod-portable`](https://gemilangteknologi.com/r/backpack-hero-mod-portable) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://denspaulelectric.com/r/backpack-hero-mod-portable`](https://denspaulelectric.com/r/backpack-hero-mod-portable) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
